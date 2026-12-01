@@ -152,7 +152,7 @@ function statsCard(d, s) {
     seed: 11,
     css: `.k-ring{stroke-dasharray:100;stroke-dashoffset:100;animation:k-draw 1.8s cubic-bezier(.3,.7,.2,1) .4s forwards}
 @keyframes k-draw{to{stroke-dashoffset:0}}`,
-    label: `Estadísticas de GitHub: ${fmt(s.total)} contribuciones totales, ${d.commitsYear} commits en el último año, ${d.prs} pull requests, ${d.issues} issues, ${d.repos} repositorios públicos, ${d.stars} estrellas, racha más larga de ${s.longest} días`,
+    label: `Estadísticas de GitHub: ${fmt(s.total)} contribuciones totales, ${d.commitsYear} commits en el último año, ${d.prs} pull requests, ${d.issues} issues, ${d.repos} repositorios públicos, ${d.stars} estrellas, racha más larga de ${plural(s.longest, "día", "días")}`,
     body: `${heading("Estadísticas")}\n${list}\n${ring}`,
   });
 }
@@ -308,7 +308,7 @@ function constellationCard(d, s) {
 .k-beam{opacity:0;animation:k-beam 7s ease-in-out 2.5s infinite}
 @keyframes k-beam{0%{opacity:0;transform:translateX(0)}8%,45%{opacity:1}55%,100%{opacity:0;transform:translateX(${Math.round(gridW + 60)}px)}}`,
     defs: `<linearGradient id="k-beamg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="${C.sky}" stop-opacity="0"/><stop offset=".5" stop-color="${C.sky}" stop-opacity=".16"/><stop offset="1" stop-color="${C.sky}" stop-opacity="0"/></linearGradient>`,
-    label: `Constelación de contribuciones: ${d.lastYear.total} contribuciones en el último año, ${activeDays} días activos, racha actual de ${s.current} días y racha más larga de ${s.longest} días`,
+    label: `Constelación de contribuciones: ${d.lastYear.total} contribuciones en el último año, ${plural(activeDays, "día activo", "días activos")}, racha actual de ${plural(s.current, "día", "días")} y racha más larga de ${plural(s.longest, "día", "días")}`,
     body: `${heading("Constelación de contribuciones", 32, 36, "Cada estrella es un día con contribuciones en el último año")}
 ${pills}
 ${months.join("")}${weekdays}

@@ -17,12 +17,12 @@
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
-<img src="https://raw.githubusercontent.com/Angelsep21/Angelsep21/output/stats.svg" width="49%" alt="Estadísticas de GitHub de Angel Gabriel">
-<img src="https://raw.githubusercontent.com/Angelsep21/Angelsep21/output/langs.svg" width="49%" alt="Lenguajes más usados">
+<img src="https://raw.githubusercontent.com/Angelsep21/Angelsep21/refs/heads/output/stats.svg" width="49%" alt="Estadísticas de GitHub de Angel Gabriel">
+<img src="https://raw.githubusercontent.com/Angelsep21/Angelsep21/refs/heads/output/langs.svg" width="49%" alt="Lenguajes más usados">
 
-<img src="https://raw.githubusercontent.com/Angelsep21/Angelsep21/output/constellation.svg" width="100%" alt="Constelación de contribuciones del último año">
+<img src="https://raw.githubusercontent.com/Angelsep21/Angelsep21/refs/heads/output/constellation.svg" width="100%" alt="Constelación de contribuciones del último año">
 
-<img src="https://raw.githubusercontent.com/Angelsep21/Angelsep21/output/snake.svg" width="100%" alt="Serpiente animada recorriendo el calendario de contribuciones">
+<img src="https://raw.githubusercontent.com/Angelsep21/Angelsep21/refs/heads/output/snake.svg" width="100%" alt="Serpiente animada recorriendo el calendario de contribuciones">
 
 <img src="./assets/divider.svg" width="100%" alt="">
 

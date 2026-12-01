@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="60" viewBox="0 0 760 60" role="img" aria-label="Entusiasta de la IA Local · Diseñando lógica y software robusto">
+<title>Entusiasta de la IA Local · Diseñando lógica y software robusto</title>
+<defs><linearGradient id="ty-bg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0A1A4A"/><stop offset="1" stop-color="#132E6B"/></linearGradient></defs>
+<style>
+.ty-cur{animation:ty-blink 1s steps(1) infinite}
+@keyframes ty-blink{50%{opacity:0}}
+.ty-glint{stroke-dasharray:10 90;animation:ty-glint 6s linear infinite}
+@keyframes ty-glint{to{stroke-dashoffset:-100}}
+.ty-star{transform-box:fill-box;transform-origin:center;animation:ty-spin 6s linear infinite}
+@keyframes ty-spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="758" height="58" rx="29" fill="url(#ty-bg)" stroke="#24489A"/>
+<rect class="ty-glint" x="1" y="1" width="758" height="58" rx="29" fill="none" stroke="#F7D117" stroke-width="1.6" stroke-linecap="round" pathLength="100"/>
+<path class="ty-star" d="M36 21L38.52 27.48L45 30L38.52 32.52L36 39L33.48 32.52L27 30L33.48 27.48Z" fill="#F7D117"/>
+<path class="ty-star" d="M724 21L726.52 27.48L733 30L726.52 32.52L724 39L721.48 32.52L715 30L721.48 27.48Z" fill="#F7D117" style="animation-direction:reverse"/>
+<clipPath id="ty0"><rect x="247.5" y="8" height="44" width="0"><animate attributeName="width" values="0;0;265.0;265.0;0;0" keyTimes="0;0.0295;0.1891;0.3659;0.4347;1" dur="10.18s" repeatCount="indefinite"/></rect></clipPath>
+<text clip-path="url(#ty0)" x="247.5" y="37" textLength="265.0" lengthAdjust="spacingAndGlyphs" style="font:600 19px 'Cascadia Code',Consolas,'SFMono-Regular',Menlo,'Courier New',monospace;fill:#F7D117" xml:space="preserve">Entusiasta de la IA Local</text>
+<clipPath id="ty1"><rect x="194.5" y="8" height="44" width="0"><animate attributeName="width" values="0;0;371.0;371.0;0;0" keyTimes="0;0.4691;0.6925;0.8694;0.9656;1" dur="10.18s" repeatCount="indefinite"/></rect></clipPath>
+<text clip-path="url(#ty1)" x="194.5" y="37" textLength="371.0" lengthAdjust="spacingAndGlyphs" style="font:600 19px 'Cascadia Code',Consolas,'SFMono-Regular',Menlo,'Courier New',monospace;fill:#F7D117" xml:space="preserve">Diseñando lógica y software robusto</text>
+<rect class="ty-cur" x="247.5" y="18" width="3" height="24" rx="1" fill="#FFF3B0"><animate attributeName="x" values="247.5;247.5;247.5;515.5;515.5;247.5;194.5;194.5;568.5;568.5;194.5;247.5" keyTimes="0.0000;0.0295;0.0295;0.1891;0.3659;0.4347;0.4691;0.4691;0.6925;0.8694;0.9656;1.0000" dur="10.18s" repeatCount="indefinite"/></rect>
+</svg>

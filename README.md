@@ -2,10 +2,7 @@
 
 <img src="./assets/banner.svg" width="100%" alt="Angel Gabriel · Java · Python · Blender">
 
-<a href="https://git.io/typing-svg"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1400&color=F7D117&center=true&vCenter=true&width=620&height=40&repeat=true&lines=Entusiasta+de+la+IA+Local;Dise%C3%B1ando+l%C3%B3gica+y+software+robusto">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1400&color=16336F&center=true&vCenter=true&width=620&height=40&repeat=true&lines=Entusiasta+de+la+IA+Local;Dise%C3%B1ando+l%C3%B3gica+y+software+robusto" alt="Entusiasta de la IA Local · Diseñando lógica y software robusto">
-</picture></a>
+<img src="./assets/typing.svg" width="620" alt="Entusiasta de la IA Local · Diseñando lógica y software robusto">
 
 <img src="./assets/divider.svg" width="100%" alt="">
 

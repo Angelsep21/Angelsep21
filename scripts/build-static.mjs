@@ -42,6 +42,8 @@ const TECH = [
 
 const FOOTER_TEXT = "Construyendo código bajo un cielo de estrellas";
 
+const TYPING_LINES = ["Entusiasta de la IA Local", "Diseñando lógica y software robusto"];
+
 // ---------------------------------------------------------------- presentación
 function aboutCard() {
   const w = 1000;
@@ -295,10 +297,71 @@ ${houses}
   });
 }
 
+// ---------------------------------------------------------------- texto que se escribe solo
+function typing() {
+  const w = 760;
+  const h = 60;
+  const CH = 10.6; // ancho por carácter (textLength) para que cursor y recorte coincidan
+  const y = 37;
+  const timeline = [];
+  let t = 0.3;
+  for (const line of TYPING_LINES) {
+    const len = [...line].length;
+    const L = len * CH;
+    const start = (w - L) / 2;
+    const typed = t + len * 0.065;
+    const hold = typed + 1.8;
+    const gone = hold + len * 0.028;
+    timeline.push({ line, L, start, t0: t, t1: typed, t2: hold, t3: gone });
+    t = gone + 0.35;
+  }
+  const dur = t;
+  const k = (v) => (v / dur).toFixed(4);
+
+  const texts = timeline
+    .map(({ line, L, start, t0, t1, t2, t3 }, i) => `<clipPath id="ty${i}"><rect x="${start.toFixed(1)}" y="8" height="44" width="0"><animate attributeName="width" values="0;0;${L.toFixed(1)};${L.toFixed(1)};0;0" keyTimes="0;${k(t0)};${k(t1)};${k(t2)};${k(t3)};1" dur="${dur.toFixed(2)}s" repeatCount="indefinite"/></rect></clipPath>
+<text clip-path="url(#ty${i})" x="${start.toFixed(1)}" y="${y}" textLength="${L.toFixed(1)}" lengthAdjust="spacingAndGlyphs" style="font:600 19px ${MONO};fill:${C.gold}" xml:space="preserve">${esc(line)}</text>`)
+    .join("\n");
+
+  // El cursor sigue a la línea activa
+  const xs = [];
+  const ks = [];
+  timeline.forEach(({ L, start, t0, t1, t2, t3 }) => {
+    xs.push(start, start, start + L + 3, start + L + 3, start);
+    ks.push(t0, t0, t1, t2, t3);
+  });
+  xs.unshift(timeline[0].start);
+  ks.unshift(0);
+  xs.push(timeline[0].start);
+  ks.push(dur);
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(TYPING_LINES.join(" · "))}">
+<title>${esc(TYPING_LINES.join(" · "))}</title>
+<defs><linearGradient id="ty-bg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="${C.bg1}"/><stop offset="1" stop-color="${C.bg2}"/></linearGradient></defs>
+<style>
+.ty-cur{animation:ty-blink 1s steps(1) infinite}
+@keyframes ty-blink{50%{opacity:0}}
+.ty-glint{stroke-dasharray:10 90;animation:ty-glint 6s linear infinite}
+@keyframes ty-glint{to{stroke-dashoffset:-100}}
+.ty-star{transform-box:fill-box;transform-origin:center;animation:ty-spin 6s linear infinite}
+@keyframes ty-spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="${w - 2}" height="${h - 2}" rx="${(h - 2) / 2}" fill="url(#ty-bg)" stroke="${C.border}"/>
+<rect class="ty-glint" x="1" y="1" width="${w - 2}" height="${h - 2}" rx="${(h - 2) / 2}" fill="none" stroke="${C.gold}" stroke-width="1.6" stroke-linecap="round" pathLength="100"/>
+<path class="ty-star" d="${STAR4(36, h / 2, 9)}" fill="${C.gold}"/>
+<path class="ty-star" d="${STAR4(w - 36, h / 2, 9)}" fill="${C.gold}" style="animation-direction:reverse"/>
+${texts}
+<rect class="ty-cur" x="${timeline[0].start.toFixed(1)}" y="18" width="3" height="24" rx="1" fill="${C.cream}"><animate attributeName="x" values="${xs.map((v) => v.toFixed(1)).join(";")}" keyTimes="${ks.map(k).join(";")}" dur="${dur.toFixed(2)}s" repeatCount="indefinite"/></rect>
+</svg>
+`;
+}
+
 // ---------------------------------------------------------------- main
 await mkdir(OUT, { recursive: true });
 await writeFile(join(OUT, "about.svg"), aboutCard());
 await writeFile(join(OUT, "tech.svg"), techCard());
 await writeFile(join(OUT, "divider.svg"), divider());
 await writeFile(join(OUT, "footer.svg"), footer());
-console.log("assets/ actualizado: about.svg, tech.svg, divider.svg, footer.svg");
+await writeFile(join(OUT, "typing.svg"), typing());
+console.log("assets/ actualizado: about.svg, tech.svg, divider.svg, footer.svg, typing.svg");

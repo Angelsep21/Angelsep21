@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="230" viewBox="0 0 495 230" role="img" aria-label="Lenguajes más usados: PHP 46.0%, HTML 32.5%, CSS 7.3%, JavaScript 6.6%, TypeScript 5.5%, Python 1.5%">
+<title>Lenguajes más usados: PHP 46.0%, HTML 32.5%, CSS 7.3%, JavaScript 6.6%, TypeScript 5.5%, Python 1.5%</title>
+<defs>
+<linearGradient id="k-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A1A4A"/><stop offset="1" stop-color="#132E6B"/></linearGradient>
+<radialGradient id="k-halo"><stop offset="0" stop-color="#FFF0A0" stop-opacity=".75"/><stop offset="1" stop-color="#F2E27B" stop-opacity="0"/></radialGradient>
+<linearGradient id="k-gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE98A"/><stop offset="1" stop-color="#E8A93A"/></linearGradient>
+<clipPath id="k-bar"><rect x="26" y="60" width="443" height="12" rx="6"/></clipPath>
+<linearGradient id="k-shineg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<style>
+.k-t{font:700 19px Georgia,'Times New Roman',serif;fill:#F7D117}
+.k-st{font:400 12px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#8EA7D6}
+.k-lb{font:400 13px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#DCE8FF}
+.k-vl{font:700 13px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#F7D117}
+.k-sky circle{animation:k-tw 3s ease-in-out infinite}
+@keyframes k-tw{0%,100%{opacity:.15}50%{opacity:.9}}
+.k-glint{stroke-dasharray:7 93;animation:k-glint 8s linear infinite}
+@keyframes k-glint{to{stroke-dashoffset:-100}}
+.k-up{animation:k-up .8s cubic-bezier(.2,.7,.2,1) both}
+@keyframes k-up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.k-spin{transform-box:fill-box;transform-origin:center;animation:k-spin 9s linear infinite}
+@keyframes k-spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}.k-grow{transform-box:fill-box;transform-origin:left;animation:k-grow 1s cubic-bezier(.3,.7,.2,1) both}
+@keyframes k-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.k-shine{animation:k-shine 4.5s ease-in-out 1.8s infinite;transform:translateX(-80px)}
+@keyframes k-shine{0%{transform:translateX(-80px)}60%,100%{transform:translateX(523px)}}</style>
+<rect x=".5" y=".5" width="494" height="229" rx="16" fill="url(#k-bg)" stroke="#24489A"/>
+<g class="k-sky"><circle cx="54" cy="24" r="1.1" fill="#FFF6D0" style="animation-duration:2.9s;animation-delay:-1.6s"/><circle cx="112" cy="118" r="1.4" fill="#FFF6D0" style="animation-duration:4.5s;animation-delay:-0.0s"/><circle cx="347" cy="54" r="0.7" fill="#FFF6D0" style="animation-duration:5.0s;animation-delay:-4.2s"/><circle cx="234" cy="166" r="0.7" fill="#FFF6D0" style="animation-duration:3.4s;animation-delay:-3.3s"/><circle cx="478" cy="55" r="1.4" fill="#FFF6D0" style="animation-duration:2.7s;animation-delay:-1.0s"/><circle cx="382" cy="43" r="1.1" fill="#FFF6D0" style="animation-duration:3.1s;animation-delay:-2.5s"/><circle cx="459" cy="171" r="1.4" fill="#FFF6D0" style="animation-duration:4.7s;animation-delay:-3.2s"/><circle cx="396" cy="159" r="0.7" fill="#FFF6D0" style="animation-duration:2.9s;animation-delay:-2.6s"/><circle cx="435" cy="210" r="1.4" fill="#FFF6D0" style="animation-duration:3.9s;animation-delay:-1.6s"/><circle cx="441" cy="53" r="0.9" fill="#FFF6D0" style="animation-duration:4.4s;animation-delay:-0.8s"/><circle cx="333" cy="198" r="1.4" fill="#FFF6D0" style="animation-duration:2.0s;animation-delay:-2.9s"/><circle cx="262" cy="168" r="0.9" fill="#FFF6D0" style="animation-duration:2.9s;animation-delay:-0.3s"/><circle cx="15" cy="52" r="1.1" fill="#FFF6D0" style="animation-duration:2.3s;animation-delay:-2.9s"/><circle cx="455" cy="156" r="0.7" fill="#FFF6D0" style="animation-duration:2.5s;animation-delay:-3.7s"/><circle cx="272" cy="75" r="0.7" fill="#FFF6D0" style="animation-duration:4.5s;animation-delay:-3.7s"/><circle cx="409" cy="158" r="0.7" fill="#FFF6D0" style="animation-duration:2.5s;animation-delay:-3.3s"/><circle cx="310" cy="56" r="0.9" fill="#FFF6D0" style="animation-duration:2.7s;animation-delay:-1.2s"/><circle cx="274" cy="219" r="0.7" fill="#FFF6D0" style="animation-duration:4.1s;animation-delay:-2.5s"/><circle cx="63" cy="213" r="1.1" fill="#FFF6D0" style="animation-duration:4.0s;animation-delay:-4.9s"/><circle cx="387" cy="187" r="0.7" fill="#FFF6D0" style="animation-duration:2.2s;animation-delay:-3.9s"/><circle cx="305" cy="133" r="1.1" fill="#FFF6D0" style="animation-duration:4.1s;animation-delay:-3.0s"/><circle cx="292" cy="57" r="1.1" fill="#FFF6D0" style="animation-duration:2.6s;animation-delay:-4.9s"/></g>
+<rect class="k-glint" x=".5" y=".5" width="494" height="229" rx="16" fill="none" stroke="#F7D117" stroke-width="1.6" stroke-linecap="round" pathLength="100"/>
+<g class="k-spin"><path d="M32 22L34.24 27.759999999999998L40 30L34.24 32.24L32 38L29.759999999999998 32.24L24 30L29.759999999999998 27.759999999999998Z" fill="#F7D117"/></g><text class="k-t k-up" x="48" y="37">Lenguajes más usados</text>
+<g clip-path="url(#k-bar)"><rect x="465.9" y="60" width="3.1" height="12" fill="#1B3570"/><rect class="k-grow" x="26.0" y="60" width="203.7" height="12" fill="#4F5D95" style="animation-delay:0.30s"/><rect class="k-grow" x="229.7" y="60" width="144.1" height="12" fill="#e34c26" style="animation-delay:0.42s"/><rect class="k-grow" x="373.8" y="60" width="32.2" height="12" fill="#663399" style="animation-delay:0.54s"/><rect class="k-grow" x="405.9" y="60" width="29.3" height="12" fill="#f1e05a" style="animation-delay:0.66s"/><rect class="k-grow" x="435.3" y="60" width="24.1" height="12" fill="#3178c6" style="animation-delay:0.78s"/><rect class="k-grow" x="459.4" y="60" width="6.5" height="12" fill="#3572A5" style="animation-delay:0.90s"/><rect class="k-shine" x="26" y="60" width="60" height="12" fill="url(#k-shineg)"/></g>
+<g class="k-up" style="animation-delay:0.50s">
+<circle cx="32" cy="106" r="5" fill="#4F5D95"><animate attributeName="r" values="5;6.3;5" dur="2.6s" begin="0.0s" repeatCount="indefinite"/></circle>
+<text class="k-lb" x="44" y="110">PHP</text><text class="k-vl" x="226" y="110" text-anchor="end">46.0%</text>
+<rect x="26" y="119" width="200" height="4" rx="2" fill="#1B3570"/>
+<rect class="k-grow" x="26" y="119" width="92.0" height="4" rx="2" fill="#4F5D95" style="animation-delay:0.70s"/>
+</g>
+<g class="k-up" style="animation-delay:0.60s">
+<circle cx="262" cy="106" r="5" fill="#e34c26"><animate attributeName="r" values="5;6.3;5" dur="2.6s" begin="0.4s" repeatCount="indefinite"/></circle>
+<text class="k-lb" x="274" y="110">HTML</text><text class="k-vl" x="456" y="110" text-anchor="end">32.5%</text>
+<rect x="256" y="119" width="200" height="4" rx="2" fill="#1B3570"/>
+<rect class="k-grow" x="256" y="119" width="65.0" height="4" rx="2" fill="#e34c26" style="animation-delay:0.80s"/>
+</g>
+<g class="k-up" style="animation-delay:0.70s">
+<circle cx="32" cy="146" r="5" fill="#663399"><animate attributeName="r" values="5;6.3;5" dur="2.6s" begin="0.8s" repeatCount="indefinite"/></circle>
+<text class="k-lb" x="44" y="150">CSS</text><text class="k-vl" x="226" y="150" text-anchor="end">7.3%</text>
+<rect x="26" y="159" width="200" height="4" rx="2" fill="#1B3570"/>
+<rect class="k-grow" x="26" y="159" width="14.5" height="4" rx="2" fill="#663399" style="animation-delay:0.90s"/>
+</g>
+<g class="k-up" style="animation-delay:0.80s">
+<circle cx="262" cy="146" r="5" fill="#f1e05a"><animate attributeName="r" values="5;6.3;5" dur="2.6s" begin="1.2s" repeatCount="indefinite"/></circle>
+<text class="k-lb" x="274" y="150">JavaScript</text><text class="k-vl" x="456" y="150" text-anchor="end">6.6%</text>
+<rect x="256" y="159" width="200" height="4" rx="2" fill="#1B3570"/>
+<rect class="k-grow" x="256" y="159" width="13.2" height="4" rx="2" fill="#f1e05a" style="animation-delay:1.00s"/>
+</g>
+<g class="k-up" style="animation-delay:0.90s">
+<circle cx="32" cy="186" r="5" fill="#3178c6"><animate attributeName="r" values="5;6.3;5" dur="2.6s" begin="1.6s" repeatCount="indefinite"/></circle>
+<text class="k-lb" x="44" y="190">TypeScript</text><text class="k-vl" x="226" y="190" text-anchor="end">5.5%</text>
+<rect x="26" y="199" width="200" height="4" rx="2" fill="#1B3570"/>
+<rect class="k-grow" x="26" y="199" width="10.9" height="4" rx="2" fill="#3178c6" style="animation-delay:1.10s"/>
+</g>
+<g class="k-up" style="animation-delay:1.00s">
+<circle cx="262" cy="186" r="5" fill="#3572A5"><animate attributeName="r" values="5;6.3;5" dur="2.6s" begin="2.0s" repeatCount="indefinite"/></circle>
+<text class="k-lb" x="274" y="190">Python</text><text class="k-vl" x="456" y="190" text-anchor="end">1.5%</text>
+<rect x="256" y="199" width="200" height="4" rx="2" fill="#1B3570"/>
+<rect class="k-grow" x="256" y="199" width="3.0" height="4" rx="2" fill="#3572A5" style="animation-delay:1.20s"/>
+</g>
+</svg>

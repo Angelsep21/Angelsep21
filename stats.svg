@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="230" viewBox="0 0 495 230" role="img" aria-label="Estadísticas de GitHub: 31 contribuciones totales, 26 commits en el último año, 0 pull requests, 0 issues, 4 repositorios públicos, 0 estrellas, racha más larga de 2 días">
+<title>Estadísticas de GitHub: 31 contribuciones totales, 26 commits en el último año, 0 pull requests, 0 issues, 4 repositorios públicos, 0 estrellas, racha más larga de 2 días</title>
+<defs>
+<linearGradient id="k-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A1A4A"/><stop offset="1" stop-color="#132E6B"/></linearGradient>
+<radialGradient id="k-halo"><stop offset="0" stop-color="#FFF0A0" stop-opacity=".75"/><stop offset="1" stop-color="#F2E27B" stop-opacity="0"/></radialGradient>
+<linearGradient id="k-gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE98A"/><stop offset="1" stop-color="#E8A93A"/></linearGradient>
+
+</defs>
+<style>
+.k-t{font:700 19px Georgia,'Times New Roman',serif;fill:#F7D117}
+.k-st{font:400 12px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#8EA7D6}
+.k-lb{font:400 13px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#DCE8FF}
+.k-vl{font:700 13px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#F7D117}
+.k-sky circle{animation:k-tw 3s ease-in-out infinite}
+@keyframes k-tw{0%,100%{opacity:.15}50%{opacity:.9}}
+.k-glint{stroke-dasharray:7 93;animation:k-glint 8s linear infinite}
+@keyframes k-glint{to{stroke-dashoffset:-100}}
+.k-up{animation:k-up .8s cubic-bezier(.2,.7,.2,1) both}
+@keyframes k-up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.k-spin{transform-box:fill-box;transform-origin:center;animation:k-spin 9s linear infinite}
+@keyframes k-spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}.k-ring{stroke-dasharray:100;stroke-dashoffset:100;animation:k-draw 1.8s cubic-bezier(.3,.7,.2,1) .4s forwards}
+@keyframes k-draw{to{stroke-dashoffset:0}}</style>
+<rect x=".5" y=".5" width="494" height="229" rx="16" fill="url(#k-bg)" stroke="#24489A"/>
+<g class="k-sky"><circle cx="253" cy="121" r="1.1" fill="#FFF6D0" style="animation-duration:3.8s;animation-delay:-4.3s"/><circle cx="266" cy="27" r="1.1" fill="#FFF6D0" style="animation-duration:3.8s;animation-delay:-2.3s"/><circle cx="238" cy="187" r="0.9" fill="#FFF6D0" style="animation-duration:4.0s;animation-delay:-3.4s"/><circle cx="86" cy="47" r="0.9" fill="#FFF6D0" style="animation-duration:3.2s;animation-delay:-1.9s"/><circle cx="287" cy="37" r="1.1" fill="#FFF6D0" style="animation-duration:3.7s;animation-delay:-2.1s"/><circle cx="411" cy="179" r="1.4" fill="#FFF6D0" style="animation-duration:3.0s;animation-delay:-3.1s"/><circle cx="130" cy="22" r="1.1" fill="#FFF6D0" style="animation-duration:4.9s;animation-delay:-1.5s"/><circle cx="80" cy="166" r="0.9" fill="#FFF6D0" style="animation-duration:3.7s;animation-delay:-2.9s"/><circle cx="412" cy="40" r="1.4" fill="#FFF6D0" style="animation-duration:4.5s;animation-delay:-1.9s"/><circle cx="22" cy="26" r="1.4" fill="#FFF6D0" style="animation-duration:3.5s;animation-delay:-2.6s"/><circle cx="138" cy="115" r="1.1" fill="#FFF6D0" style="animation-duration:2.3s;animation-delay:-3.2s"/><circle cx="31" cy="103" r="1.1" fill="#FFF6D0" style="animation-duration:5.0s;animation-delay:-2.1s"/><circle cx="231" cy="84" r="0.7" fill="#FFF6D0" style="animation-duration:4.2s;animation-delay:-2.1s"/><circle cx="371" cy="73" r="1.1" fill="#FFF6D0" style="animation-duration:3.0s;animation-delay:-4.2s"/><circle cx="86" cy="35" r="1.1" fill="#FFF6D0" style="animation-duration:3.9s;animation-delay:-0.6s"/><circle cx="185" cy="89" r="1.4" fill="#FFF6D0" style="animation-duration:4.6s;animation-delay:-3.1s"/><circle cx="205" cy="203" r="1.1" fill="#FFF6D0" style="animation-duration:3.3s;animation-delay:-1.5s"/><circle cx="254" cy="12" r="1.4" fill="#FFF6D0" style="animation-duration:2.9s;animation-delay:-2.0s"/><circle cx="69" cy="27" r="1.1" fill="#FFF6D0" style="animation-duration:3.6s;animation-delay:-2.6s"/><circle cx="59" cy="128" r="1.1" fill="#FFF6D0" style="animation-duration:4.7s;animation-delay:-4.8s"/><circle cx="294" cy="137" r="1.1" fill="#FFF6D0" style="animation-duration:3.5s;animation-delay:-0.5s"/><circle cx="320" cy="147" r="1.4" fill="#FFF6D0" style="animation-duration:4.1s;animation-delay:-0.7s"/></g>
+<rect class="k-glint" x=".5" y=".5" width="494" height="229" rx="16" fill="none" stroke="#F7D117" stroke-width="1.6" stroke-linecap="round" pathLength="100"/>
+<g class="k-spin"><path d="M32 22L34.24 27.759999999999998L40 30L34.24 32.24L32 38L29.759999999999998 32.24L24 30L29.759999999999998 27.759999999999998Z" fill="#F7D117"/></g><text class="k-t k-up" x="48" y="37">Estadísticas</text>
+<g class="k-up" style="animation-delay:0.25s"><g transform="translate(26 60)" fill="none" stroke="#F7D117" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" color="#F7D117"><circle cx="8" cy="8" r="3.2"/><path d="M0.8 8h4M11.2 8h4"/></g><text class="k-lb" x="52" y="72">Commits (último año)</text><text class="k-vl" x="300" y="72" text-anchor="end">26</text></g>
+<g class="k-up" style="animation-delay:0.37s"><g transform="translate(26 85)" fill="none" stroke="#F7D117" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" color="#F7D117"><circle cx="4" cy="3.5" r="1.9"/><circle cx="4" cy="12.5" r="1.9"/><circle cx="12" cy="12.5" r="1.9"/><path d="M4 5.4v5.2M12 10.6V7a2.5 2.5 0 0 0-2.5-2.5H7.5M9 3l-1.5 1.5L9 6"/></g><text class="k-lb" x="52" y="97">Pull requests</text><text class="k-vl" x="300" y="97" text-anchor="end">0</text></g>
+<g class="k-up" style="animation-delay:0.49s"><g transform="translate(26 110)" fill="none" stroke="#F7D117" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" color="#F7D117"><circle cx="8" cy="8" r="6.5"/><circle cx="8" cy="8" r="1.2" fill="currentColor"/></g><text class="k-lb" x="52" y="122">Issues</text><text class="k-vl" x="300" y="122" text-anchor="end">0</text></g>
+<g class="k-up" style="animation-delay:0.61s"><g transform="translate(26 135)" fill="none" stroke="#F7D117" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" color="#F7D117"><path d="M3 2.5h8.5a1 1 0 0 1 1 1V13H4.2A1.7 1.7 0 0 1 2.5 11.3V3a.5.5 0 0 1 .5-.5zM2.5 11.3A1.7 1.7 0 0 1 4.2 9.6h8.3M5.5 13v2l1-.7 1 .7v-2"/></g><text class="k-lb" x="52" y="147">Repositorios públicos</text><text class="k-vl" x="300" y="147" text-anchor="end">4</text></g>
+<g class="k-up" style="animation-delay:0.73s"><g transform="translate(26 160)" fill="none" stroke="#F7D117" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" color="#F7D117"><path d="M8 1.3l2 4.1 4.5.6-3.3 3.1.8 4.5L8 11.5l-4 2.1.8-4.5L1.5 6l4.5-.6z"/></g><text class="k-lb" x="52" y="172">Estrellas recibidas</text><text class="k-vl" x="300" y="172" text-anchor="end">0</text></g>
+<g class="k-up" style="animation-delay:0.85s"><g transform="translate(26 185)" fill="none" stroke="#F7D117" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" color="#F7D117"><path d="M8 15c-3 0-5-2-5-4.8C3 7 6 5.6 6.2 1.5 9 3 9.6 5.5 9.3 7.5c.8-.4 1.4-1.2 1.6-2.2C12.3 6.6 13 8.3 13 10.2 13 13 11 15 8 15z"/></g><text class="k-lb" x="52" y="197">Racha más larga</text><text class="k-vl" x="300" y="197" text-anchor="end">2 días</text></g>
+<g class="k-up" style="animation-delay:.2s">
+<circle cx="400" cy="122" r="72" fill="url(#k-halo)" opacity=".25"><animate attributeName="opacity" values=".15;.4;.15" dur="4s" repeatCount="indefinite"/></circle>
+<circle cx="400" cy="122" r="52" fill="none" stroke="#1B3570" stroke-width="9"/>
+<circle class="k-ring" cx="400" cy="122" r="52" fill="none" stroke="url(#k-gold)" stroke-width="9" stroke-linecap="round" pathLength="100" transform="rotate(-90 400 122)"/>
+<g><animateTransform attributeName="transform" type="rotate" from="0 400 122" to="360 400 122" dur="10s" repeatCount="indefinite"/>
+<circle cx="400" cy="70" r="8" fill="url(#k-halo)"/><circle cx="400" cy="70" r="3" fill="#FFFBE6"/></g>
+<text x="400" y="129" text-anchor="middle" style="font:700 28px Georgia,'Times New Roman',serif;fill:#FFF3B0">31</text>
+<text x="400" y="147" text-anchor="middle" class="k-st">contribuciones</text>
+<text x="400" y="210" text-anchor="middle" class="k-st">desde 2023</text>
+</g>
+</svg>
